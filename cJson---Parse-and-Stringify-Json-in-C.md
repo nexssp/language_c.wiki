@@ -1,4 +1,4 @@
-In Nexss Programmer we have decided to use cJson library which is 
+In Nexss Programmer we have decided to use cJson library which can be found here [Dave Gamble - cJson](https://github.com/DaveGamble/cJSON)
 
 ```c
 cJSON * root = cJSON_Parse(my_json_string);
